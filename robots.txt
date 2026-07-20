@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hanochma59049.github.io/kaniyaoma-site/sitemap.xml
